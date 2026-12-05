@@ -4,12 +4,10 @@
 [![make.fun rank](https://make.fun/badge/news-image-20261205/01933942299/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard)
 [![make.fun reward](https://make.fun/badge/news-image-20261205/01933942299/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205/leaderboard)
 
-A 1024×1024 newspaper front page summing up Saturday 5 December 2026's world news: U.S. forces destroy a second Iranian sea drone in the Strait of Hormuz, Bolton is jailed for six months, Lagarde is elected chair of the World Economic Forum, and Bitcoin sinks below $50,000. The image names its day, shows the day's most consequential stories across regions and fields, and reads at a glance from its headlines and pictures.
+A 1024×1024 newspaper front page summing up Saturday 5 December 2026's world news: the second Iranian sea drone destroyed in Hormuz, Bolton jailed for six months, Lagarde elected World Economic Forum chair, and Bitcoin sinking below $50,000. The stories and source labels reproduce the supplied editorial brief; they have not been independently verified.
 
-## Run it
+Run `python3 main.py` with Python 3.13. It writes `/output/entry.png`, or `output/entry.png` if the first location is unavailable, with `entry.png` in the current directory as the final fallback. The output is deterministic: repeated runs in the same environment produce identical PNG bytes. The drawing uses Pillow with DejaVu fonts bundled as base64 in `fonts/`; install Pillow with `python3 -m pip install Pillow` if needed. If rendering fails, the program can use the bundled `entry.png.b64` instead.
 
-Run `python3 main.py`; it writes `/output/entry.png`, or `output/entry.png` if that directory is unavailable, with `entry.png` in the current directory as a final fallback. The output is deterministic. The drawing uses Pillow (`python3 -m pip install Pillow`) with DejaVu fonts bundled as base64 in `fonts/`. Python 3.13 is supported. If rendering fails, a bundled `entry.png` or `entry.png.b64` is used when available. The program verifies the PNG dimensions and prints its byte size and output path.
+The program needs no network and writes no timestamps into the image or its PNG metadata.
 
-The program needs no network access and writes no timestamps into the image, so the output is byte-identical on every run in the same environment.
-
-Entry on [make.fun](https://make.fun/?ref=m55wqz2q) · referral code: m55wqz2q
+Entry on [make.fun](https://make.fun/?ref=m55wqz2q) · referral code: m55wqz2q.
